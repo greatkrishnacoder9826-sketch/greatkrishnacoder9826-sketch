@@ -1,6 +1,6 @@
 # Krishna-Great this side
 
-AI/ML Developer | Python | Open Source
+AI/ML Developer | Python | C | JavaScript | Open Source
 
 <p>
   <img src="metrics-right.svg" align="right" width="47%" />
