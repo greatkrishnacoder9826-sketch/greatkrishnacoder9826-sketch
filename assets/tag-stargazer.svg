@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="301" height="28" viewBox="0 0 301 28" role="img" aria-label="STARGAZER: 53 STARRED · OPEN TO COLLAB">
+<rect x="0.5" y="0.5" width="300" height="27" rx="5" fill="#0b0f17" stroke="#1c2432"/>
+<rect x="1" y="1" width="86" height="26" rx="4" fill="#111722"/>
+<rect x="83" y="1" width="5" height="26" fill="#111722"/>
+<line x1="87" y1="1" x2="87" y2="27" stroke="#1c2432"/>
+<circle cx="11" cy="14" r="3" fill="#8892a6"/>
+<text x="20" y="18" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#e8edf5">STARGAZER</text>
+<text x="194" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#8892a6">53 STARRED · OPEN TO COLLAB</text>
+</svg>

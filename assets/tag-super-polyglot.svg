@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="229" height="28" viewBox="0 0 229 28" role="img" aria-label="SUPER POLYGLOT: 12 LANGUAGES">
+<rect x="0.5" y="0.5" width="228" height="27" rx="5" fill="#0b0f17" stroke="#1c2432"/>
+<rect x="1" y="1" width="122" height="26" rx="4" fill="#111722"/>
+<rect x="119" y="1" width="5" height="26" fill="#111722"/>
+<line x1="123" y1="1" x2="123" y2="27" stroke="#1c2432"/>
+<circle cx="11" cy="14" r="3" fill="#2fbf9f"/>
+<text x="20" y="18" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#e8edf5">SUPER POLYGLOT</text>
+<text x="176" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#2fbf9f">12 LANGUAGES</text>
+</svg>
