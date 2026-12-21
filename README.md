@@ -25,9 +25,23 @@
 #### Live Profile Metrics &amp; Achievements
 
 <p align="center">
+<a href="https://github.com/greatkrishnacoder9826-sketch?achievement=pull-shark&amp;tab=achievements">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/achievements-showcase-dark.svg">
+  <img alt="Achievements Showcase: Pull Shark unlocked on Dec 20 via Vision-Fly#2, plus Super Developer, Super Polyglot, Deployer, Maintainer, and Automator." src="./assets/achievements-showcase-light.svg" width="100%">
+</picture>
+</a>
+</p>
+
+<details>
+<summary><sub>Live auto-updated GitHub Metrics cards (metrics-left &amp; metrics-right)</sub></summary>
+
+<p align="center">
   <img src="./metrics-left.svg" alt="Krishna-Great live GitHub activity, 81 repositories, 2.39M+ lines added, and languages" width="49%" />
   <img src="./metrics-right.svg" alt="Krishna-Great live contributions calendar, commit streaks, and Super Developer / Super Polyglot / Deployer / Maintainer / Automator achievements" width="49%" />
 </p>
+
+</details>
 
 ---
 
